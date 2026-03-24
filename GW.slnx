@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/Build/">
+    <File Path=".gitattributes" />
+    <File Path=".gitignore" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="global.json" />
+    <File Path="nuget.config" />
+  </Folder>
+  <Folder Name="/Hosts/">
+    <Project Path="src/Web/Web.csproj" />
+  </Folder>
+  <Project Path="src/Tests/Tests.csproj" />
+</Solution>

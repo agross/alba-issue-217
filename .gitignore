@@ -1,0 +1,9 @@
+riderModule.iml
+
+*.user
+*.received.*
+
+.idea/
+bin/
+obj/
+TestResults/

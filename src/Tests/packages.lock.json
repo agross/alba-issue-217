@@ -4,9 +4,9 @@
     "net10.0": {
       "Alba": {
         "type": "Direct",
-        "requested": "[8.5.1, )",
-        "resolved": "8.5.1",
-        "contentHash": "10neopqqqp1LpHzGBxFgQUbPORLxQK3iL31EstKF3PuCWTqPvtCL+VDJnF3OS5/jzFjcQhiIxGdVFMa1nvMMyQ==",
+        "requested": "[8.4.1, )",
+        "resolved": "8.4.1",
+        "contentHash": "4oZjbfY5sNnodsRXFTOyxat6e8OHJmXCq62mstYSDm/QGdi+n6GDp9d7NvM81sF4y5ybldZOrRw8Z9TCIzVTug==",
         "dependencies": {
           "IdentityModel": "6.2.0",
           "Microsoft.AspNetCore.Authentication.JwtBearer": "10.0.0",

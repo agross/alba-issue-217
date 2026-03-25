@@ -2,6 +2,7 @@ using JasperFx;
 using JasperFx.Resources;
 using Wolverine;
 
+args = [.. args, "evil"];
 Console.WriteLine($"Args: {string.Join(" ", args)}");
 
 var builder = WebApplication.CreateBuilder(args);

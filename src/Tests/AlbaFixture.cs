@@ -1,4 +1,5 @@
 using Alba;
+using JasperFx.CommandLine;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.Extensions.DependencyInjection;
 using TUnit.Core.Interfaces;
@@ -19,6 +20,8 @@ public class AlbaFixture : IAsyncInitializer, IAsyncDisposable
   public async Task InitializeAsync()
   {
     TestContext.Current!.Output.WriteLine("Creating Web Fixture");
+
+    JasperFxEnvironment.AutoStartHost = true; // magic
 
     Alba = await AlbaHost.For<Program>(x =>
     {

@@ -7,3 +7,5 @@ riderModule.iml
 bin/
 obj/
 TestResults/
+
+.vs

@@ -10,4 +10,6 @@ builder.Host.UseWolverine().UseResourceSetupOnStartup();
 
 var app = builder.Build();
 
+app.MapGet("test", () => "Hello");
+
 await app.RunJasperFxCommands(args);
